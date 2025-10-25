@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>magic</title>
+    <style>
+        .black{
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="box1" class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+        <button onclick="magic()">Click me to see a magic</button>
+    </div>
+    <script>
+        // function magic(){
+        //     let b1 = document.getElementById("box1")
+        //     alert("Magic Loading....")
+        //     b1.innerHTML = "Magic Done"
+        // }
+        // function magic(){
+        //     let b1 = Array.from(document.getElementsByClassName("box"))
+            // for(element of b1){
+            //     console.log(element.innerHTML)
+            //     element.innerHTML = "This is " + element.innerHTML
+            // }
+        // }
+        // function magic(){
+        //     let divs = document.getElementsByTagName("div")
+        //     for(element of divs){
+        //         // console.log(element.innerHTML)
+        //         // element.innerHTML = element.innerHTML + "<p> I am good </p>"
+        //         element.classList.add("black")
+        //     }
+        // }
+        function magic(){
+            let elem = document.querySelector(".box")
+            console.log(elem)
+        }
+    </script>
+</body>
+</html>

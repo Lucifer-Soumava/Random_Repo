@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <style>
+        .box {
+            height: 30px;
+            width: 150px;
+            padding: 20px;
+            margin: 10px;
+        }
+
+        .box1 {
+            background-color: red;
+        }
+
+        .box2 {
+            background-color: blue;
+        }
+
+        .box3 {
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div id="box1" class="box box1">Box1</div>
+        <div id="box2" class="box box2">Box2</div>
+        <div id="box3" class="box box3">Box3</div>
+    </div>
+    <script>
+        let box1 = document.getElementById("box1")
+        let box2 = document.getElementById("box2")
+
+        document.querySelector(".container").addEventListener("click",(e)=>{
+            // console.log("container was clicked")
+            console.log(e.target.innerText)
+        })
+        // box1.addEventListener("click",()=>{
+        //     console.log("box1 was clicked")
+        // })
+        // box2.addEventListener("click",(e)=>{
+        //     console.log("box2 was clicked")
+        //     e.stopPropagation()
+        // })
+    </script>
+</body>
+</html>

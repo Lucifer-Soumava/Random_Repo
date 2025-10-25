@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Handler</title>
+    <style>
+        #first_span{
+            border: 2px solid black;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+
+        <span id="first_span">I am a span</span>
+        <input type="text" id="input">
+    </div>
+
+    <script>
+        const button = document.getElementById("first_span")
+        button.addEventListener('click', ()=>{
+            alert("HEYYYYYYY DON'T TOUCH ME U PERVERT!!!!!")
+        })
+        const input = document.getElementById("input")
+        input.addEventListener('keydown', (event)=>{
+            // alert("Key was pressed")
+            console.log(event.key)
+        })
+        const boxes = document.querySelectorAll('.box')
+        boxes.forEach(box=>{
+            box.addEventListener('mouseover',()=>{
+                box.style.backgroundColor = 'lightblue'
+            });
+            box.addEventListener('mouseout',()=>{
+                box.style.backgroundColor = 'beige'
+            });
+        })
+        
+    </script>
+</body>
+</html>
